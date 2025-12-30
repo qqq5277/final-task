@@ -1,0 +1,138 @@
+body {
+    background: linear-gradient(120deg, #fccb90 0%, #d57eeb 100%); 
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    color: #444;
+}
+
+.container {
+    max-width: 700px; 
+    margin: 0 auto;
+}
+
+
+.header-box {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.header-box h1 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+
+.input-section {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 20px; 
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+    backdrop-filter: blur(5px);
+    margin-bottom: 40px;
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+    border: 2px solid #eee;
+    border-radius: 15px;
+    padding: 12px;
+    font-size: 1rem;
+    outline: none;
+    resize: none;
+}
+
+textarea:focus {
+    border-color: #d57eeb; 
+}
+
+.controls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 10px;
+    gap: 15px;
+}
+
+#btnPost {
+    background: linear-gradient(to right, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 105, 135, 0.3);
+    transition: transform 0.2s;
+}
+
+#btnPost:hover {
+    transform: scale(1.05);
+}
+
+#comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.note-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    position: relative;
+    overflow: hidden;
+}
+
+.note-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #fccb90, #d57eeb);
+}
+
+.note-body {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.note-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.action-btn {
+    border: none;
+    background: #f7f7f7;
+    padding: 5px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.like-btn:hover {
+    background: #ffe3e3;
+    color: #e03131;
+}
+
+.del-btn:hover {
+    background: #333;
+    color: white;
+}
